@@ -4,13 +4,13 @@
 
 [![工具箱导航站](https://img.shields.io/badge/导航站-在线看-0E9F6E)](https://ltmg1122333-gif.github.io/lige-toolbox/) [![GLS计算器](https://img.shields.io/badge/我的原创-GLS计算器-0E9F6E)](https://github.com/ltmg1122333-gif/lotmi-gls-calculator)
 
-**26 个项目 · 7 个分类** —— 选品运营、欧众 Lotmi、亚马逊、闲鱼、自媒体、AI 工作台、开发工具。
+**26 个项目 · 7 个分类** —— 选品运营、Lotmi / Ozon、亚马逊、闲鱼、自媒体、AI 工作台、开发工具。
 
 > **关于版权（先看这条）**：其中 25 个是我收藏的开源项目，**代码版权归各自原作者**，仓库里都标了原作者链接和许可证。我做的是分类、筛选和实测点评——你认可我的判断就用，用之前请到原仓库看 LICENSE。标「无许可·仅链接」的只做推荐，不要拿来改代码商用。
 
 ---
 
-### 欧众 Lotmi / Ozon
+### Lotmi / Ozon
 
 | 项目（点名字进仓库） | 一句话 | 许可证 | 下载 |
 |---|---|---|---|
@@ -81,7 +81,7 @@
 
 ## 我的原创
 
-- [lotmi-gls-calculator](https://github.com/ltmg1122333-gif/lotmi-gls-calculator) — Lotmi（原 Ozon 跨境）GLS 运费 × 利润计算器，浏览器侧边栏，Alt+G 调出
+- [lotmi-gls-calculator](https://github.com/ltmg1122333-gif/lotmi-gls-calculator) — Lotmi / Ozon GLS 运费 × 利润计算器，浏览器侧边栏，Alt+G 调出
 
 ---
 
